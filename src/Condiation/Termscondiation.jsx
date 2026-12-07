@@ -229,11 +229,11 @@ export default function TermsConditions() {
 function SectionTitle({ title }) {
   return (
     <>
-    <main>
-      <h1 className="text-base md:text-lg font-semibold text-gray-900 mb-3">
+    <div>
+      <h2 className="text-base md:text-lg font-semibold text-gray-900 mb-3">
         {title}
-      </h1>
-    </main>
+      </h2>
+    </div>
     </>
   );
 }

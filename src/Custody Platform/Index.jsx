@@ -21,7 +21,7 @@ export default function Index() {
     "@type": "Service",
     "name": "Custody Platform",
     "description": "Our custody platform offers secure and compliant storage solutions for digital assets, providing institutional-grade security, regulatory compliance, and seamless integration with trading and settlement systems.",
-    "url": "https://secureledgerssolutions.com/custody-platform",
+    "url": "https://secureledgerssolutions.com/custody-services",
     "serviceType": "Crypto Custody",
     "provider": {
       "@type": "Organization",
@@ -40,9 +40,9 @@ export default function Index() {
   return (
     <>
       <SEO
-        title="Crypto Custody Platform & OTC Execution - Secure Ledger Solutions"
-        description="Our custody platform offers secure and compliant storage solutions for digital assets, providing institutional-grade security, regulatory compliance, and seamless integration with trading and settlement systems."
-        url="https://secureledgerssolutions.com/custody-platform"
+        title="Institutional Crypto Custody Services | Secure Ledger Solutions"
+        description="Institutional crypto custody design: multi-sig and cold storage, key isolation, approval governance and secure links to OTC trading and settlement."
+        url="https://secureledgerssolutions.com/custody-services"
         image="https://secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />

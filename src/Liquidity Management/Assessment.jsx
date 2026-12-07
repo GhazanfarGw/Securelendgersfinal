@@ -1,5 +1,6 @@
 import React, { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
+import { trackLead } from "../lib/analytics";
 
 const servicesData = {
   "Security & Risk Management": {
@@ -92,6 +93,7 @@ export default function ContactServicePage() {
         "m5W1vJH1hNlv0MfTj"
       )
       .then(() => {
+        trackLead("assessment_liquidity", form.current);
         form.current.reset();
         setSubServices([]);
         setExtraFields([]);

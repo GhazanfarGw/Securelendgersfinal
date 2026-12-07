@@ -4,65 +4,84 @@ const Footer = () => {
     return (
         <div className='bg-[#252E42]'>
             <div className='lg:max-w-6xl xl:max-w-7xl duration-500 mx-auto justify-center md:pt-20 md:pb-10 xl:px-10 lg:px-10 md:px-10 py-10'>
-                <h1 className='text-[#aaa] md:text-base text-sm justify-center pb-5 px-5 '>
-                    Website last updated: May 18, 2026
-                </h1>
+                <p className='text-[#aaa] md:text-base text-sm justify-center pb-5 px-5 '>
+                    Website last updated: December 7, 2026
+                </p>
                 <div className='px-4 md:px-0 py-2'>
                     <span>
                         <a href="/">
-                            <img src='../whitelogo.png' className='md:w-52 w-52' alt='favicon.png'/>
+                            <img src='/whitelogo.png' className='md:w-52 w-52' alt='Secure Ledger Solutions logo' width='208' loading='lazy'/>
                         </a>
                     </span>
 
                 </div>
-                <div className='md:grid md:grid-cols-5 md:gap-8 max-w-screen-2xl mx-auto justify-center py-5 text-white px-7'>
+                <div className='md:grid md:grid-cols-3 lg:grid-cols-6 md:gap-8 max-w-screen-2xl mx-auto justify-center py-5 text-white px-7'>
                     <div className=''>
-                        <h1 className='text-white text-base justify-center font-semibold'>
-                            Empower your business with Safeguard digital assets
-                        </h1>
+                        <h2 className='text-white text-base justify-center font-semibold'>
+                            Private liquidity, custody & digital asset security
+                        </h2>
                         <p className='text-sm text-[#C3CDD3] md:pt-4 pt-3'>
-                            Secure ledgers solutions offers to convert your cryptocurrency into cash, having a trusted partner is essential to ensure a smooth, secure, and efficient process.
+                            Secure Ledger Solutions helps institutions, family offices and high-net-worth clients convert, settle and protect digital assets through private OTC execution, structured custody and compliance-aligned workflows.
                         </p>
                     </div>
                     <div className='md:pt-0 pt-10'>
-                        <h1 className='text-white text-base justify-center font-semibold'>
+                        <h2 className='text-white text-base justify-center font-semibold'>
                             Address
-                        </h1>
+                        </h2>
                         <p className='text-sm text-[#C3CDD3] md:pt-4 pt-2'>
                             33 Queen St, London EC4R 1AP. <br /> 15813 Waterloo Rd, Cleveland, OH 44110, USA.
                         </p>
                     </div>
                     <div className='md:pt-0 pt-10'>
-                        <h1 className='text-white text-base justify-center font-semibold'>
+                        <h2 className='text-white text-base justify-center font-semibold'>
+                            Services
+                        </h2>
+                        <ul className="space-y-2 text-sm md:pt-4 pt-2">
+                            <li><Link to="/liquidity-management" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Liquidity Management & OTC</Link></li>
+                            <li><Link to="/custody-services" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Custody Services</Link></li>
+                            <li><Link to="/transaction-systems" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Transaction Systems</Link></li>
+                            <li><Link to="/security-risk" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Security & Risk</Link></li>
+                            <li><Link to="/asset-protection" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Asset Protection</Link></li>
+                            <li><Link to="/security-governance" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Security Governance</Link></li>
+                            <li><Link to="/client-experience" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Client Experience</Link></li>
+                        </ul>
+                    </div>
+                    <div className='md:pt-0 pt-10'>
+                        <h2 className='text-white text-base justify-center font-semibold'>
                             Important Links
-                        </h1>
+                        </h2>
                         <div>
                             <ul className="space-y-2 text-sm md:pt-4 pt-2">
-                                <li><Link to="/privacy-policy" className="text-sm text-[#C3CDD3] hover:text-base duration-500">Privacy Policy</Link></li>
-                                <li><Link to="/terms-conditions" className="text-sm text-[#C3CDD3] hover:text-base duration-500">Terms of Service</Link></li>
-                                <li><Link to="/faqs" className="text-sm text-[#C3CDD3] hover:text-base duration-500">FAQs</Link></li>
-                                <li><Link to="/blog" className="text-sm text-[#C3CDD3] hover:text-base duration-500">Blog</Link></li>
-                                <li><Link to="/careers" className="text-sm text-[#C3CDD3] hover:text-base duration-500">Careers</Link></li>
+                                <li><Link to="/contact-us" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Contact Us</Link></li>
+                                <li><Link to="/privacy-policy" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Privacy Policy</Link></li>
+                                <li><Link to="/terms-conditions" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Terms of Service</Link></li>
+                                <li><Link to="/faqs" className="text-sm text-[#C3CDD3] hover:text-white duration-500">FAQs</Link></li>
+                                <li><Link to="/blog" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Blog</Link></li>
+                                <li><Link to="/careers" className="text-sm text-[#C3CDD3] hover:text-white duration-500">Careers</Link></li>
                             </ul>
                         </div>
                     </div>
                     <div className='md:pt-0 pt-10'>
-                        <h1 className='text-white text-base justify-center font-semibold'>
+                        <h2 className='text-white text-base justify-center font-semibold'>
                             Contact Us
-                        </h1>
-                        <p className='text-sm md:text-xs text-[#C3CDD3] md:pt-4 pt-2'>
+                        </h2>
+                        <a href='mailto:support@secureledgerssolutions.com' className='block text-sm md:text-xs text-[#C3CDD3] md:pt-4 pt-2 hover:text-white break-all'>
                             support@secureledgerssolutions.com
-                        </p>
+                        </a>
+                        <Link to="/contact-us" className='inline-block mt-4 text-sm text-white border border-[#2F6FD6] rounded-lg px-4 py-2 hover:bg-[#2F6FD6] duration-300'>
+                            Book a consultation
+                        </Link>
                     </div>
                     <div className='md:pt-0 pt-10'>
-                        <h1 className='text-white text-base justify-center font-semibold'>
+                        <h2 className='text-white text-base justify-center font-semibold'>
                             Community
-                        </h1>
+                        </h2>
                         <div className="flex flex-row gap-5 pt-5">
 
                             {/* Facebook */}
                             <a 
                                 href="https://www.facebook.com/profile.php?id=61588264681373"
+                                aria-label="Secure Ledger Solutions on Facebook"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="border border-blue-600 rounded-full p-2 hover:bg-blue-600 duration-300"
@@ -75,6 +94,7 @@ const Footer = () => {
                             {/* Instagram */}
                             <a 
                                 href="https://www.instagram.com/secure_ledger_solutions/"
+                                aria-label="Secure Ledger Solutions on Instagram"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="border border-pink-500 rounded-full p-2 hover:bg-pink-500 duration-300"
@@ -87,6 +107,7 @@ const Footer = () => {
                             {/* LinkedIn */}
                             <a 
                                 href="https://www.linkedin.com/company/secureledgerssolutions/"
+                                aria-label="Secure Ledger Solutions on LinkedIn"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="border border-[#136690] rounded-full p-2 hover:bg-[#136690] duration-300"
@@ -102,7 +123,7 @@ const Footer = () => {
                 <div className='mx-auto justify-center px-5 border-t py-5 border-[#136690]'>
                     <div className=''>
                         <p className='md:text-sm text-xs text-[#C3CDD3] text-center'>
-                            Secure Ledger Solutions © 2026. All right reserved.
+                            Secure Ledger Solutions © {new Date().getFullYear()}. All rights reserved.
                         </p>
                     </div>
                 </div>

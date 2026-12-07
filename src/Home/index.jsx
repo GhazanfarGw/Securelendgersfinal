@@ -1,5 +1,6 @@
 import React from 'react';
 import SEO from "../components/SEO";
+import { organizationSchema, websiteSchema } from "../seo/site";
 
 import Dashboard from './Dashboard'
 import Header from './header'
@@ -14,42 +15,17 @@ import Institutional from './Institutional';
 import ComparisonSection from './ComparisonSection';
 import Launched from './Launched';
 import Discover from './Discover';
+import MarketUpdate from './MarketUpdate';
 
 function Index() {
 
-    const schema = [
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
-      "sameAs": [
-        "https://www.facebook.com/profile.php?id=61588264681373",
-        "https://www.linkedin.com/company/secureledgerssolutions/",
-        "https://www.instagram.com/secure_ledger_solutions/"
-      ]
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/"
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "FinancialService",
-      "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "description": "Convert cryptocurrency into cash securely and efficiently."
-    }
-  ];
+  const schema = [organizationSchema, websiteSchema];
 
   return (
     <>
       <SEO
-        title="Crypto Liquidation, Security Risk & Asset Protection - Secure Ledger Solutions"
-        description="Execute high-value crypto trades with deep liquidity, OTC desk routing, slippage-optimized execution, security risk management & digital asset protection."
+        title="Private Crypto Liquidity, OTC Desk & Digital Asset Custody | Secure Ledger Solutions"
+        description="Sell or convert large crypto privately. OTC block trades, crypto-to-fiat settlement, multi-sig custody and security advisory for institutions and HNW clients."
         url="https://secureledgerssolutions.com/"
         image="https://secureledgerssolutions.com/og-image.jpg"
         schema={schema}
@@ -59,6 +35,7 @@ function Index() {
         <Dashboard/>
         <Exchange/>
         <Launched/>
+        <MarketUpdate/>
         <ComparisonSection/>  
         <Trustbar/>
         <Ourclient/>

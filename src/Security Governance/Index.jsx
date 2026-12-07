@@ -38,8 +38,8 @@ export default function Index() {
   return (
     <>
       <SEO
-        title="Crypto Security Governance & OTC Execution - Secure Ledger Solutions"
-        description="Our security governance framework ensures robust protection for digital assets through comprehensive risk management, compliance oversight, and proactive threat mitigation strategies."
+        title="Digital Asset Security Governance | Secure Ledger Solutions"
+        description="Digital asset security governance: approval hierarchies, access control, policy enforcement and continuous monitoring for institutions holding crypto."
         url="https://secureledgerssolutions.com/security-governance"
         image="https://secureledgerssolutions.com/og-image.jpg"
         schema={schema}

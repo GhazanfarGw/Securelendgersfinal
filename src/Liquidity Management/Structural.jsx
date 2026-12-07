@@ -24,34 +24,34 @@ const Process = () => {
                             <div className="mx-auto w-16 h-1 bg-[#243A6B] md:my-5 my-2 rounded"></div>
                             <div className='md:grid md:grid-cols-2 md:gap-5 gap-3 text-[#C3CDD3] mt-10'>
                                 <div className='bg-[#fff] border p-5 py-5 md:px-5 md:mt-10 border-opacity-30 mt-7 hover:scale-105 duration-200 rounded-lg hover:bg-[#E8EDFF]'>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Custodial Risk & Asset Rehypothecation
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         User assets held on centralized platforms are often subject to internal capital allocation, lending exposure, and balance sheet risk, increasing the probability of loss during insolvency events.
                                     </p>
                                 </div>
                                 <div className='bg-[#fff] border p-5 py-5 md:px-5 md:mt-10 border-opacity-30 mt-5 hover:scale-105 duration-200 rounded-lg hover:bg-[#E8EDFF]'>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                       Liquidity Fragmentation & Execution Inefficiency
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                        Crypto liquidity is distributed across multiple venues, leading to slippage, poor order execution, and price impact for high-volume transactions without proper aggregation.
                                     </p>
                                 </div>
                                 <div className='bg-[#fff] border p-5 py-5 md:px-5 border-opacity-30 mt-5 hover:scale-105 duration-200 rounded-lg hover:bg-[#E8EDFF]'>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Regulatory & Compliance Exposure
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Inadequate AML/KYC frameworks and jurisdictional risks can result in account freezes, asset seizures, and restricted fund access.
                                     </p>                        
                                                             
                                 </div>
                                 <div className='bg-[#fff] border p-5 py-5 md:px-5 border-opacity-30 mt-5 hover:scale-105 duration-200 rounded-lg hover:bg-[#E8EDFF]'> 
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Market Exposure & Adverse Execution Risk
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Public order book execution exposes transactions to front-running, MEV exploitation, and unfavorable price movement.
                                     </p>
@@ -59,9 +59,9 @@ const Process = () => {
 
                             </div>
                             <div className='bg-[#fff] border p-5 py-10 md:px-5 md:mt-10 border-opacity-30 mt-5 hover:scale-105 duration-200 rounded-lg hover:bg-[#E8EDFF]'> 
-                                <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm text-[#1A2B6B]'>
+                                <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm text-[#1A2B6B]'>
                                     End-to-End Digital Asset Execution Infrastructure
-                                </h1>
+                                </h3>
                                 <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
 
                                     Secure Ledger Solutions provides a fully integrated framework covering asset acquisition, secure custody, liquidity

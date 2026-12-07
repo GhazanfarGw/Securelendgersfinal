@@ -38,8 +38,8 @@ export default function Index() {
   return (
     <>
       <SEO
-        title="Crypto Transaction Systems & OTC Execution - Secure Ledger Solutions"
-        description="Our transaction systems provide seamless integration for high-volume crypto transactions, offering institutional liquidity management, OTC block trading, smart order routing, and fiat-to-crypto settlement infrastructure."
+        title="Crypto Transaction & Settlement Systems | Secure Ledger Solutions"
+        description="Crypto transaction and settlement systems for high-volume flows: OTC block trading, smart order routing, approval controls and fiat-to-crypto settlement."
         url="https://secureledgerssolutions.com/transaction-systems"
         image="https://secureledgerssolutions.com/og-image.jpg"
         schema={schema}

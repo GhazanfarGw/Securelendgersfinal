@@ -1,0 +1,94 @@
+// Central analytics helpers.
+//
+// Every event is pushed to window.dataLayer so Google Tag Manager
+// (container GTM-NKQQRS9K) stays the single place where GA4, Google Ads
+// and other tags are configured. See docs/marketing/GTM-GA4-SETUP.md for
+// the matching tags, triggers and variables.
+//
+// No personal data (name, email, phone, wallet address, message text) is
+// ever sent: only the service category, page and link details.
+
+const isBrowser = typeof window !== "undefined";
+
+export function pushEvent(event, params = {}) {
+  if (!isBrowser) return;
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event, ...params });
+}
+
+// Fired on every client-side route change (the initial load included).
+export function trackPageView(path) {
+  if (!isBrowser) return;
+  pushEvent("virtual_page_view", {
+    page_path: path,
+    page_location: window.location.href,
+    page_title: document.title,
+  });
+}
+
+// Fired after a lead form is sent successfully.
+// formId: short name of the form, e.g. "contact_page" or "assessment_liquidity".
+export function trackLead(formId, formEl) {
+  if (!isBrowser) return;
+  const get = (name) => {
+    const field = formEl && formEl.elements ? formEl.elements.namedItem(name) : null;
+    return field && "value" in field ? field.value : undefined;
+  };
+  const service = get("service");
+  const subservice = get("subservice");
+  const transactionSize = Number(get("transaction_size")) || undefined;
+
+  pushEvent("generate_lead", {
+    form_id: formId,
+    lead_service: service,
+    lead_subservice: subservice,
+    // Bucketed rather than exact, so no deal size is exposed in reports.
+    lead_size_band: sizeBand(transactionSize),
+    page_path: window.location.pathname,
+  });
+
+  // Meta Pixel standard Lead event (pixel is loaded in public/index.html).
+  if (typeof window.fbq === "function") {
+    window.fbq("track", "Lead", { content_category: service || formId });
+  }
+}
+
+function sizeBand(value) {
+  if (!value) return undefined;
+  if (value < 100000) return "under_100k";
+  if (value < 1000000) return "100k_1m";
+  if (value < 10000000) return "1m_10m";
+  return "10m_plus";
+}
+
+// One delegated listener for the whole site: tracks consultation CTAs,
+// email/phone/WhatsApp clicks and outbound links without touching every
+// component.
+export function initClickTracking() {
+  if (!isBrowser || window.__slsClickTracking) return;
+  window.__slsClickTracking = true;
+
+  document.addEventListener(
+    "click",
+    (e) => {
+      const link = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+      if (!link) return;
+      const href = link.getAttribute("href") || "";
+      const text = (link.innerText || link.getAttribute("aria-label") || "").trim().slice(0, 80);
+      const base = { link_text: text, link_url: href, page_path: window.location.pathname };
+
+      if (href.startsWith("mailto:")) {
+        pushEvent("contact_click", { ...base, contact_method: "email" });
+      } else if (href.startsWith("tel:")) {
+        pushEvent("contact_click", { ...base, contact_method: "phone" });
+      } else if (/wa\.me|whatsapp\.com/i.test(href)) {
+        pushEvent("contact_click", { ...base, contact_method: "whatsapp" });
+      } else if (/\/contact-us\b/.test(href)) {
+        pushEvent("cta_click", { ...base, cta_type: "consultation" });
+      } else if (/^https?:\/\//i.test(href) && !href.includes(window.location.hostname)) {
+        pushEvent("outbound_click", base);
+      }
+    },
+    { capture: true }
+  );
+}
