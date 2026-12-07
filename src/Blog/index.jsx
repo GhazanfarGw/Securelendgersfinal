@@ -1,51 +1,46 @@
 import React from "react";
 import SEO from "../components/SEO";
-
+import PageShell from "../components/PageShell";
+import CtaBand from "../components/CtaBand";
 import Dashboard from "./Dashboard";
-import Footer from "../Home/Footer";
-import Header from "../Home/header";
+import { SITE_URL, organizationSchema, breadcrumbSchema } from "../seo/site";
+import { blogs } from "./data/blogboxes";
 
 function Index() {
-
+  const url = `${SITE_URL}/blog`;
   const schema = [
     {
       "@context": "https://schema.org",
       "@type": "Blog",
-      "name": "Insights on crypto liquidity management, digital asset protection, blockchain security, OTC trading, compliance & institutional crypto strategies.",
-      "url": "https://secureledgerssolutions.com/blog"
+      name: "Secure Ledger Solutions Insights",
+      description:
+        "Guides on crypto recovery, scams, stuck withdrawals, safe investing and crypto regulation from a team with 10 years in crypto.",
+      url,
+      publisher: organizationSchema,
+      blogPost: blogs.slice(0, 10).map((b) => ({
+        "@type": "BlogPosting",
+        headline: b.title,
+        url: `${SITE_URL}/${b.slug}`,
+      })),
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
-      "sameAs": [
-        "https://www.facebook.com/profile.php?id=61588264681373",
-        "https://www.linkedin.com/company/secureledgerssolutions/",
-        "https://www.instagram.com/secure_ledger_solutions/"
-      ]
-    }
+    breadcrumbSchema([
+      { name: "Home", url: `${SITE_URL}/` },
+      { name: "Insights", url },
+    ]),
   ];
 
   return (
-    <>
+    <PageShell>
       <SEO
-        title="Crypto Insights & Digital Asset Security Blog - Secure Ledger Solutions"
-        description="Insights on crypto liquidity management, digital asset protection, blockchain security, OTC trading, compliance & institutional crypto strategies."
-        url="https://secureledgerssolutions.com/blog"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        title="Crypto Guides: Scams, Recovery & Investing | Secure Ledger Solutions"
+        description="Practical crypto guides on recovery scams, stuck withdrawals, frozen accounts, safe buying and selling, investment strategy and new regulation."
+        url={url}
+        image={`${SITE_URL}/og-image.jpg`}
         schema={schema}
       />
-
-      <Header />
-
-      <main>
-        <Dashboard />
-      </main>
-
-      <Footer />
-    </>
+      <Dashboard />
+      <CtaBand />
+    </PageShell>
   );
 }
 

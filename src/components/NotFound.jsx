@@ -5,10 +5,10 @@ import Header from "../Home/header";
 import Footer from "../Home/Footer";
 
 const links = [
-  { to: "/liquidity-management", label: "Liquidity Management & OTC Execution" },
-  { to: "/custody-services", label: "Digital Asset Custody" },
-  { to: "/security-risk", label: "Security & Risk Management" },
-  { to: "/asset-protection", label: "Asset Protection" },
+  { to: "/crypto-recovery", label: "Crypto Recovery Help" },
+  { to: "/stuck-crypto-withdrawal", label: "Stuck Withdrawals" },
+  { to: "/crypto-scam-recovery", label: "Scams & Hacks" },
+  { to: "/crypto-consulting", label: "Crypto Consulting" },
   { to: "/blog", label: "Insights & Guides" },
   { to: "/faqs", label: "FAQs" },
 ];
@@ -44,10 +44,10 @@ export default function NotFound() {
             ))}
           </ul>
           <Link
-            to="/contact-us"
+            to="/case-review"
             className="inline-block mt-10 bg-[#2F6FD6] text-white px-6 py-3 rounded-xl shadow-md hover:shadow-lg transition"
           >
-            Book a Private Consultation
+            Start a case review
           </Link>
         </div>
       </main>

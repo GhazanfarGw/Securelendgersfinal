@@ -1,7 +1,7 @@
 {
   "short_name": "Secure Ledger",
   "name": "Secure Ledger Solutions",
-  "description": "Private crypto liquidity, OTC execution and digital asset custody.",
+  "description": "Crypto recovery help and crypto consulting from a team with 10 years in crypto.",
   "icons": [
     {
       "src": "favicon_black.png",
@@ -11,6 +11,6 @@
   ],
   "start_url": "/",
   "display": "standalone",
-  "theme_color": "#1A2B6B",
+  "theme_color": "#0B1533",
   "background_color": "#ffffff"
 }

@@ -5,9 +5,23 @@ import Blog03 from "./Blog3";
 import Blog04 from "./Blog4";
 import Blog05 from "./Blog5";
 import Blog06 from "./Blog6";
+import Blog07 from "./Blog7";
 
 
 const rawBlogs = [
+  {
+    id: 7,
+    url: "crypto-recovery-scams-warning-signs",
+    ownH1: true,
+    title: "How to Spot a Crypto Recovery Scam (and What Real Help Looks Like)",
+    seoTitle: "Crypto Recovery Scams: Warning Signs & What Real Help Looks Like",
+    category: "Scam Alert",
+    description: "Scam victims are often targeted a second time by fake recovery firms and fake lawyers. The red flags in FBI and FTC warnings, questions to ask, and where to report.",
+    metaDescription: "Lost crypto to a scam? Watch for fake recovery firms and fake lawyers. The red flags from FBI and FTC warnings, the questions to ask, and where to report.",
+    image: "/blog/crypto-recovery-scams.jpg",
+    date: "December 7, 2026",
+    content: Blog07,
+  },
   {
     id: 6,
     url: "genius-act-stablecoin-law-explained",

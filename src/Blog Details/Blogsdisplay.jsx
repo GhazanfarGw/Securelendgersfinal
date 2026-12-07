@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom"
 import { blogs } from "../Blog/data/blogboxes"
 import SEO from "../components/SEO"
 import { SITE_URL, absoluteUrl, breadcrumbSchema, providerRef, LOGO_URL } from "../seo/site"
+import { Container, Eyebrow, Breadcrumbs } from "../ui"
 
 const toIso = (dateText) => {
   const d = new Date(dateText)
@@ -17,7 +18,6 @@ const BlogPage = () => {
   if (!blog) return null
 
   const Content = blog.content
-  const HeroTitle = blog.ownH1 ? "p" : "h1"
   const url = `${SITE_URL}/${blog.slug}`
   const image = absoluteUrl(blog.image)
   const published = toIso(blog.date)
@@ -41,46 +41,54 @@ const BlogPage = () => {
     },
     breadcrumbSchema([
       { name: "Home", url: `${SITE_URL}/` },
-      { name: "Blog", url: `${SITE_URL}/blog` },
+      { name: "Insights", url: `${SITE_URL}/blog` },
       { name: blog.title, url },
     ]),
   ]
 
   return (
     <>
-      <div className="lg:max-w-6xl xl:max-w-7xl mx-auto justify-center w-full md:px-10 px-5 pt-5 md:pt-8">
+      <SEO
+        title={blog.seoTitle || `${blog.title} | Secure Ledger Solutions`}
+        description={blog.metaDescription || blog.description}
+        url={url}
+        image={image}
+        type="article"
+        publishedTime={published}
+        modifiedTime={modified}
+        schema={schema}
+      />
 
-        <SEO
-          title={blog.seoTitle || `${blog.title} | Secure Ledger Solutions`}
-          description={blog.metaDescription || blog.description}
-          url={url}
-          image={image}
-          type="article"
-          publishedTime={published}
-          modifiedTime={modified}
-          schema={schema}
-        />
-
-        {/* Hero. Posts that render their own <h1> get a plain title here, so
-            every article has exactly one <h1>. */}
-        <section className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20">
-
-          <div className="md:top-1/4 md:px-10 px-5 pt-5 md:pt-16 max-w-6xl mx-auto">
-            <HeroTitle className="text-xl max-w-3xl md:text-4xl text-[#fff] font-medium">
-              {blog.title}
-            </HeroTitle>
-
-            <p className="text-sm mt-8 opacity-80">
-              Published: {blog.date}
-              {blog.updated && blog.updated !== blog.date ? ` · Updated: ${blog.updated}` : ""}
-            </p>
+      {/* Hero. Posts that render their own <h1> (ownH1) show it in the article
+          header right below, so every article has exactly one <h1>. */}
+      <section className="relative overflow-hidden bg-ink-950 bg-grid-dark text-white">
+        <div aria-hidden="true" className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-brand-600/40 blur-3xl" />
+        <Container className={`relative ${blog.ownH1 ? "py-8 md:py-10" : "py-12 md:py-16"}`}>
+          <div className="[&_a]:text-ink-300 [&_span]:text-ink-300">
+            <Breadcrumbs
+              items={[
+                { name: "Home", path: "/" },
+                { name: "Insights", path: "/blog" },
+                { name: blog.title },
+              ]}
+            />
           </div>
+          <div className="mt-5 flex flex-wrap items-center gap-3 text-sm">
+            <Eyebrow tone="dark">{blog.category}</Eyebrow>
+            <span className="text-ink-300">
+              Published {blog.date}
+              {blog.updated && blog.updated !== blog.date ? ` · Updated ${blog.updated}` : ""}
+            </span>
+          </div>
+          {!blog.ownH1 && (
+            <h1 className="mt-5 max-w-4xl text-3xl md:text-5xl font-extrabold leading-[1.1] tracking-tight">
+              {blog.title}
+            </h1>
+          )}
+        </Container>
+      </section>
 
-        </section>
-
-        {/* Blog Content */}
-          <Content />
-      </div>
+      <Content />
     </>
   )
 }

@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { ArrowRight, ShieldCheck } from "lucide-react";
 
 // Shared layout for long-form articles: reading-progress bar, article body,
-// sticky table of contents with jump links, and a consultation CTA.
+// sticky table of contents with jump links, and a case review CTA.
 export default function ArticleLayout({ title, intro, toc, children, updated }) {
   const [progress, setProgress] = useState(0);
   const ticking = useRef(false);
@@ -22,60 +23,74 @@ export default function ArticleLayout({ title, intro, toc, children, updated }) 
   }, []);
 
   return (
-    <div className="bg-[#f7f8fc] min-h-screen">
-      <div className="fixed top-0 left-0 h-1 bg-blue-600 z-50" style={{ width: `${progress}%` }} />
+    <div className="bg-ink-50">
+      <div className="fixed top-0 left-0 h-1 bg-brand-600 z-[60]" style={{ width: `${progress}%` }} />
 
-      <div className="max-w-6xl mx-auto px-0 md:px-6 py-12 grid md:grid-cols-3 gap-10">
-        <article className="md:col-span-2 space-y-8">
-          <header className="bg-white rounded-2xl shadow p-6 md:p-8 border border-gray-100">
-            <h1 className="text-2xl md:text-4xl font-bold text-[#1A2B6B] mb-4 leading-tight">{title}</h1>
+      <div className="max-w-7xl mx-auto px-5 md:px-8 py-10 md:py-14 grid lg:grid-cols-3 gap-10">
+        <article className="lg:col-span-2 space-y-6">
+          <header className="bg-white rounded-3xl p-6 md:p-10 ring-1 ring-ink-200">
+            <h1 className="text-3xl md:text-[2.6rem] font-extrabold tracking-tight text-ink-900 mb-4 leading-[1.12]">{title}</h1>
             {updated && (
-              <p className="text-xs text-gray-500 mb-4">
-                By the Secure Ledger Solutions Research Desk · Updated {updated}
+              <p className="text-sm text-ink-500 mb-5">
+                By the Secure Ledger Solutions team · Updated {updated}
               </p>
             )}
-            <div className="text-gray-700 leading-relaxed space-y-4">{intro}</div>
+            <div className="text-ink-700 text-lg leading-relaxed space-y-4">{intro}</div>
           </header>
 
           {children}
 
-          <div className="bg-[#1A2B6B] rounded-2xl p-6 md:p-8 text-white">
-            <h2 className="text-xl md:text-2xl font-bold">Talk to a specialist</h2>
-            <p className="mt-3 text-[#C3CDD3] leading-relaxed">
-              Planning a large conversion, settlement or custody change? Get a confidential
-              execution and security plan built around your size, assets and jurisdiction.
-            </p>
-            <Link
-              to="/contact-us"
-              className="inline-block mt-5 bg-white text-[#1A2B6B] font-semibold px-6 py-3 rounded-xl hover:shadow-lg transition"
-            >
-              Book a private consultation →
-            </Link>
+          <div className="relative overflow-hidden rounded-3xl bg-ink-950 bg-grid-dark p-7 md:p-10 text-white">
+            <div aria-hidden="true" className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-600/40 blur-3xl" />
+            <div className="relative">
+              <h2 className="text-2xl md:text-3xl font-bold">Need help with your crypto?</h2>
+              <p className="mt-3 max-w-xl text-ink-300 leading-relaxed">
+                A stuck withdrawal, a frozen account, a scam or a big decision to make? Tell us what is going on and get
+                an honest view of your options from a team with 10 years in crypto.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link
+                  to="/case-review"
+                  className="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-5 py-3 font-semibold text-white hover:bg-brand-700 transition"
+                >
+                  Start a case review <ArrowRight size={18} aria-hidden="true" />
+                </Link>
+                <Link
+                  to="/crypto-consulting"
+                  className="inline-flex items-center gap-2 rounded-xl bg-white/10 px-5 py-3 font-semibold text-white ring-1 ring-white/20 hover:bg-white/15 transition"
+                >
+                  Crypto consulting
+                </Link>
+              </div>
+              <p className="mt-5 flex items-center gap-2 text-sm text-emerald-300">
+                <ShieldCheck size={16} aria-hidden="true" /> We will never ask for your seed phrase, private keys or passwords.
+              </p>
+            </div>
           </div>
 
-          <p className="text-xs text-gray-500 leading-relaxed px-1">
-            This article is general information, not investment, legal or tax advice. Market
-            conditions and regulations change; confirm details with qualified advisers before acting.
+          <p className="text-xs text-ink-500 leading-relaxed px-1">
+            This article is general information, not investment, legal or tax advice. Market conditions and
+            regulations change; confirm details with qualified advisers before acting.
           </p>
         </article>
 
-        <aside className="hidden md:block">
-          <nav aria-label="Table of contents" className="bg-white rounded-2xl shadow p-6 sticky top-24">
-            <p className="font-semibold mb-4 text-[#1A2B6B]">Table of Contents</p>
-            <ul className="space-y-2 text-sm">
+        <aside className="hidden lg:block">
+          <nav aria-label="Table of contents" className="bg-white rounded-3xl p-6 ring-1 ring-ink-200 sticky top-32">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-700 mb-4">On this page</p>
+            <ul className="space-y-2.5 text-sm">
               {toc.map((t) => (
                 <li key={t.id}>
-                  <a href={`#${t.id}`} className="text-gray-700 hover:text-blue-600">
+                  <a href={`#${t.id}`} className="text-ink-600 hover:text-brand-700">
                     {t.label}
                   </a>
                 </li>
               ))}
             </ul>
             <Link
-              to="/contact-us"
-              className="block mt-6 text-center bg-[#2F6FD6] text-white text-sm font-semibold px-4 py-3 rounded-xl hover:shadow-md transition"
+              to="/case-review"
+              className="flex items-center justify-center gap-2 mt-6 bg-brand-600 text-white text-sm font-semibold px-4 py-3 rounded-xl hover:bg-brand-700 transition"
             >
-              Book a consultation
+              Start a case review <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </nav>
         </aside>
@@ -86,16 +101,16 @@ export default function ArticleLayout({ title, intro, toc, children, updated }) 
 
 export function Section({ id, title, children }) {
   return (
-    <section id={id} className="scroll-mt-24 bg-white rounded-2xl shadow p-6 md:p-8 border border-gray-100">
-      <h2 className="text-xl font-bold text-[#1A2B6B] mb-4">{title}</h2>
-      <div className="text-gray-700 leading-relaxed space-y-4">{children}</div>
+    <section id={id} className="scroll-mt-32 bg-white rounded-3xl p-6 md:p-10 ring-1 ring-ink-200">
+      <h2 className="text-xl md:text-2xl font-bold tracking-tight text-ink-900 mb-4">{title}</h2>
+      <div className="text-ink-700 leading-relaxed space-y-4">{children}</div>
     </section>
   );
 }
 
 export function Bullets({ items }) {
   return (
-    <ul className="list-disc pl-5 space-y-2">
+    <ul className="list-disc marker:text-brand-500 pl-5 space-y-2">
       {items.map((item, i) => (
         <li key={i}>{item}</li>
       ))}
