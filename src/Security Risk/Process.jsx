@@ -32,9 +32,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center md:text-2xl text-lg font-bold text-center text-[#fff]'>1</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                        Risk Assessment
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                        We analyze wallet infrastructure, transaction flows, custody models, and exposure points.
                                     </p>
@@ -46,9 +46,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>2</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Screening & Audit Deployment
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Implement AML screening tools, blockchain analytics, and audit frameworks.
                                     </p>
@@ -60,9 +60,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>3</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Risk Mitigation Execution
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Deploy multi-layer security controls, transaction approval systems, and risk-reduction strategies.
                                     </p>
@@ -74,9 +74,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>4</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Monitoring & Continuous Protection
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Ongoing monitoring using threat detection systems, anomaly tracking, and security alerts.
                                     </p>

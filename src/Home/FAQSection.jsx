@@ -81,6 +81,26 @@ const faqs = [
     a: "We leverage OTC execution, private liquidity networks, and non-custodial frameworks, reducing reliance on centralized platforms and minimizing exposure to exchange-related risks.",
   },
   {
+    q: "Can I sell a large amount of Bitcoin without moving the market?",
+    a: "Yes. Large orders are usually executed away from the public order book, either as an OTC block trade at a firm quoted price or in smaller slices across several venues over an agreed period. Both approaches limit slippage and avoid signalling your trade to other market participants. We recommend the method based on order size, asset liquidity and timing.",
+  },
+  {
+    q: "How does crypto-to-fiat settlement work?",
+    a: "After onboarding and compliance checks, we agree the asset, size, pricing method and settlement currency with you. Execution follows that plan, and proceeds are settled to a verified account in your name. Settlement terms, including timing and sequencing, are agreed in writing before any funds move.",
+  },
+  {
+    q: "What do I need for onboarding (KYC/KYB)?",
+    a: "Individuals typically provide government-issued ID, proof of address and information on source of funds and source of wealth. Companies and funds typically provide incorporation documents, details of directors and beneficial owners, and the same source-of-funds information. Exact requirements depend on jurisdiction and transaction size.",
+  },
+  {
+    q: "How do you execute trades when the market is highly volatile?",
+    a: "In volatile conditions we favour firm-quote block trades or staged execution with pre-agreed price limits, and we confirm settlement terms in advance. The goal is to control slippage and counterparty exposure, not to time the market. We do not give investment advice on whether to buy or sell.",
+  },
+  {
+    q: "What does the GENIUS Act mean for businesses that use stablecoins?",
+    a: "The GENIUS Act is the US federal law for payment stablecoins. It takes effect on January 18, 2027 and requires permitted issuers to back their coins 1:1 with cash and other high-quality liquid assets, publish monthly reserve reports and honour redemptions. Businesses that hold or settle in stablecoins should confirm that the coins they use come from issuers that will be permitted under the new rules.",
+  },
+  {
     q: "How do I get started?",
     a: "You can begin by requesting a private consultation, where we assess your requirements and design a tailored execution and security strategy.",
   },
@@ -111,7 +131,7 @@ const FAQSection = () => {
       <SEO
         title="FAQs | Secure Ledger Solutions Crypto Services"
         description="Answers to FAQs on crypto liquidity management, digital asset protection, OTC execution, security frameworks & institutional advisory services."
-        url="https://secureledgerssolutions.com/faq"
+        url="https://secureledgerssolutions.com/faqs"
         image="https://secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />

@@ -32,9 +32,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>1</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                        Submit Your Case
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                        Provide details including wallet addresses, transaction IDs, platform information, and known access limitations.
                                     </p>
@@ -43,9 +43,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>2</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Assessment & Analysis
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         We conduct blockchain tracing, wallet analysis, and recovery feasibility evaluation using specialized tools and methodologies.
                                     </p>
@@ -54,9 +54,9 @@ const Process = () => {
                                     <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-center mx-auto bg-[#1768C3] h-10 w-10 rounded-full items-center'>
                                         <div className='py-1 justify-center text-2xl font-bold text-center text-[#fff]'>3</div>
                                     </div>
-                                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                    <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='font-semibold md:text-base text-sm lg:pt-5 pt-3 text-[#1A2B6B]'>
                                         Findings & Guidance
-                                    </h1>
+                                    </h3>
                                     <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] md:text-sm text-xs leading-normal'>
                                         Receive a clear technical assessment, asset location insights, and recommended next steps, based on your case.
                                     </p>

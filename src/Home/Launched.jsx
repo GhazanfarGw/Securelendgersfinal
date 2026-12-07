@@ -18,9 +18,9 @@ function About() {
           Trusted Partner
         </span>
         {/* Premium Heading */}
-          <h1 className="mt-2 md:mt-4 text-xl md:text-3xl font-bold text-[#1A2B6B] leading-tight">
+          <h2 className="mt-2 md:mt-4 text-xl md:text-3xl font-bold text-[#1A2B6B] leading-tight">
               Your Trusted Partner in Blockchain <br className="hidden xl:block lg:block"/> Security
-          </h1>
+          </h2>
           <p className="text-gray-500 my-4 md:text-sm text-xs">
             The foundation of every relationship is trust.
           </p>

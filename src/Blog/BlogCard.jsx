@@ -10,7 +10,8 @@ const BlogCard = ({ blog }) => {
           <img
           src={blog.image}
           className="w-full h-48 object-cover group-hover:scale-105 transition"
-          alt="images"/>
+          alt={blog.title}
+          loading="lazy"/>
         </div>
 
         <div className="p-5">

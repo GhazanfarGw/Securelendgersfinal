@@ -33,9 +33,9 @@ function Getting() {
                                 <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='bg-[#F5F7FD] h-14 w-14 rounded-xl items-center border'>
                                     <img className='py-4 px-3' src="icons8-consultation-100.png" alt="" />
                                 </div>
-                                <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
                                     Security-First Architecture
-                                </h1>
+                                </h3>
                                 <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] text-sm leading-normal'>
                                     We implement defense-in-depth strategies, including multi-layer authentication, private key isolation, and secure transaction flows.
                                 </p>
@@ -44,9 +44,9 @@ function Getting() {
                                 <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='bg-[#F5F7FD] h-14 w-14 rounded-xl items-center border'>
                                     <img className='py-4 px-3' src="icons8-proposal-100.png" alt="" />
                                 </div>
-                                <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
                                     Tailored Advisory                                
-                                </h1>
+                                </h3>
                                 <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] text-sm leading-normal'>
                                     Every engagement is structured based on portfolio size, asset distribution, custody model, and risk exposure.
                                 </p>
@@ -55,9 +55,9 @@ function Getting() {
                                 <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='bg-[#F5F7FD] h-14 w-14 rounded-xl items-center border'>
                                     <img className='py-4 px-3' src="icons8-game-plan-100.png" alt="" />
                                 </div>
-                                <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
                                     Institutional Liquidity Execution
-                                </h1>
+                                </h3>
                                 <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] text-sm leading-normal'>
                                     Access OTC desks, dark pools, and liquidity routing strategies designed to minimize slippage, market impact, and counterparty risk.
                                 </p>
@@ -66,9 +66,9 @@ function Getting() {
                                 <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='bg-[#F5F7FD] h-14 w-14 rounded-xl items-center border'>
                                     <img className='py-4 px-3' src="icons8-weak-financial-growth-100.png" alt="" />
                                 </div>
-                                <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
+                                <h3 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='text-base font-bold lg:pt-5 pt-3 text-[#1A2B6B]'>
                                     Compliance & AML
-                                </h1>
+                                </h3>
                                 <p data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='md:pt-5 pt-3 text-[#6D7380] text-sm leading-normal'>
                                     Full regulatory alignment with AML/KYC standards, audit-ready processes, and transparent reporting frameworks.
                                 </p>

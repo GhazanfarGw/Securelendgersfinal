@@ -1,8 +1,10 @@
 import React, { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
+import { trackLead } from "../lib/analytics";
 import Header from "./header";
 import Footer from "./Footer";
 import SEO from "../components/SEO";
+import { organizationSchema } from "../seo/site";
 
 const servicesData = {
   "Security & Risk Management": {
@@ -67,23 +69,8 @@ export default function ContactServicePage() {
           "name": "Contact Secure Ledger Solutions - Private Crypto Advisory",
           "description": "Submit secure service requests for crypto security, transaction support, and asset recovery.",
           "url": "https://secureledgerssolutions.com/contact-us",
-          "mainEntity": {
-            "@type": "Organization",
-            "name": "Secure Ledger Solutions",
-            "url": "https://secureledgerssolutions.com/",
-            "logo": "https://secureledgerssolutions.com/favicon_black.png",
-            "sameAs": [
-              "https://www.facebook.com/profile.php?id=61588264681373",
-              "https://www.linkedin.com/company/secureledgerssolutions/",
-              "https://www.instagram.com/secure_ledger_solutions/"
-            ],
-            "contactPoint": {
-              "@type": "ContactPoint",
-              "contactType": "customer support",
-              "availableLanguage": ["English"]
-            }
-          }
-    }];
+          "mainEntity": organizationSchema
+}];
   const form = useRef();
   const [subServices, setSubServices] = useState([]);
   const [extraFields, setExtraFields] = useState([]);
@@ -119,6 +106,7 @@ export default function ContactServicePage() {
         "m5W1vJH1hNlv0MfTj"
       )
       .then(() => {
+        trackLead("contact_page", form.current);
         form.current.reset();
         setSubServices([]);
         setExtraFields([]);

@@ -18,7 +18,7 @@ return (
     <div className="md:top-1/4 pt-5 md:pt-16">
 
         <h1 className="text-xl md:text-4xl items-center duration-300 text-[#1A2B6B] font-medium mb-5">
-            Lastest Crypto Blogs
+            Latest Crypto Insights
         </h1>
 
         <SearchBar setSearch={setSearch} />

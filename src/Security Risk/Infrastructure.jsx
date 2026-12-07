@@ -66,9 +66,9 @@ const Infrastructure = () => {
         <div className='items-center overflow-hidden mx-auto bg-[#186DC8] max-w-5xl rounded-xl justify-center'>
             <div className='md:px-10 px-5 py-5 md:py-12'>
                 <div data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='mx-auto overflow-hidden text-[#fff]'>
-                    <h1 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='lg:text-3xl text-xl md:pt-5 font-bold text-[#fff]'>
+                    <h2 data-aos="zoom-in-up" data-aos-delay="300" data-aos-duration="400" className='lg:text-3xl text-xl md:pt-5 font-bold text-[#fff]'>
                       Secure Ledger Solutions Risk & Security Infrastructure
-                    </h1>
+                    </h2>
                     <p className="md:text-base text-sm text-[#fff] text-opacity-75 pt-3 leading-relaxed">
                       Designed for Protection, Compliance, and Controlled Execution at Scale
                     </p>
