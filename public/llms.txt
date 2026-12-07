@@ -1,26 +1,36 @@
 # Secure Ledger Solutions
 
-> Secure Ledger Solutions provides private crypto liquidity, OTC block-trade execution, crypto-to-fiat settlement, digital asset custody architecture and security advisory for institutions, funds, family offices and high-net-worth clients. Offices: London (33 Queen St, EC4R 1AP) and Cleveland, Ohio (15813 Waterloo Rd, OH 44110). Contact: support@secureledgerssolutions.com
+> Secure Ledger Solutions is a team with 10 years in crypto. We help people and businesses when crypto goes wrong (stuck or pending withdrawals, frozen or restricted exchange accounts, scams and hacks, lost wallet access, crypto sent to the wrong network or address, and claims against collapsed exchanges) and we give plain-language crypto consulting on investment strategy, buying and selling safely and portfolio reviews. We never ask for seed phrases, private keys or passwords, and we do not guarantee recovery. Offices: London (33 Queen St, EC4R 1AP) and Cleveland, Ohio (15813 Waterloo Rd, OH 44110). Contact: support@secureledgerssolutions.com
 
-## Services
-- [Liquidity Management & OTC Execution](https://secureledgerssolutions.com/liquidity-management): OTC block trades, multi-venue liquidity routing, slippage-controlled execution and fiat settlement for large orders.
-- [Custody Services](https://secureledgerssolutions.com/custody-services): multi-signature and cold-storage custody design, key isolation and approval governance.
-- [Transaction Systems](https://secureledgerssolutions.com/transaction-systems): structured settlement and transaction controls.
-- [Security & Risk](https://secureledgerssolutions.com/security-risk): wallet security, risk assessment, transaction screening and monitoring.
-- [Asset Protection](https://secureledgerssolutions.com/asset-protection): asset tracing, blockchain analysis and recovery case evaluation.
-- [Security Governance](https://secureledgerssolutions.com/security-governance): access control, approval hierarchies and operational security frameworks.
-- [Client Experience](https://secureledgerssolutions.com/client-experience): dedicated, high-touch coverage for private clients.
+## Crypto recovery assistance
+- [Crypto recovery overview](https://secureledgerssolutions.com/crypto-recovery): what we can and cannot do, our five-step process, and the red flags of recovery scams.
+- [Crypto withdrawal stuck or pending](https://secureledgerssolutions.com/stuck-crypto-withdrawal): exchanges or apps that will not release funds, endless verification, "release fee" demands.
+- [Frozen or restricted exchange account](https://secureledgerssolutions.com/frozen-exchange-account): account locks, KYC and source-of-funds reviews, compliance holds and escalation.
+- [Crypto scam and hack recovery](https://secureledgerssolutions.com/crypto-scam-recovery): fund tracing, evidence reports, reporting to law enforcement and exchanges, securing what is left.
+- [Lost crypto wallet access](https://secureledgerssolutions.com/lost-crypto-wallet-access): forgotten passwords, partial seed phrases, old wallet files and inheritance access.
+- [Stuck or misdirected crypto transfers](https://secureledgerssolutions.com/stuck-crypto-transaction): wrong network, missing memo or tag, unconfirmed transactions.
+- [Collapsed exchange and bankruptcy claims](https://secureledgerssolutions.com/exchange-bankruptcy-claims): filing and tracking claims with bankruptcy estates.
+
+## Crypto consulting
+- [Crypto consulting overview](https://secureledgerssolutions.com/crypto-consulting)
+- [Crypto investment strategy](https://secureledgerssolutions.com/crypto-investment-consulting): long-term and short-term plans, allocation, risk limits.
+- [Buying and selling crypto safely](https://secureledgerssolutions.com/buy-and-sell-crypto-safely): platforms, fees, large orders and OTC.
+- [Crypto portfolio review](https://secureledgerssolutions.com/crypto-portfolio-review): concentration, risk, security and tax records.
+- [Wallet security and custody](https://secureledgerssolutions.com/custody-services), [OTC and large trades](https://secureledgerssolutions.com/liquidity-management), [Security risk review](https://secureledgerssolutions.com/security-risk)
 
 ## Guides
-- [How to Sell a Large Amount of Bitcoin Without Moving the Market (2026)](https://secureledgerssolutions.com/how-to-sell-large-amounts-of-bitcoin-otc)
+- [How to Spot a Crypto Recovery Scam (and What Real Help Looks Like)](https://secureledgerssolutions.com/crypto-recovery-scams-warning-signs)
 - [The GENIUS Act Explained: What the US Stablecoin Law Means for Businesses in 2027](https://secureledgerssolutions.com/genius-act-stablecoin-law-explained)
+- [How to Sell a Large Amount of Bitcoin Without Moving the Market (2026)](https://secureledgerssolutions.com/how-to-sell-large-amounts-of-bitcoin-otc)
 - [Top Crypto Market Makers & Liquidity Providers: 2026 Guide](https://secureledgerssolutions.com/crypto-market-makers-liquidity-providers-usa-canada-2026)
 - [The Complete Guide to Cryptocurrency Asset Protection](https://secureledgerssolutions.com/liquidity-providers-custody-solutions)
 - [Understanding Liquidity in Cryptocurrencies](https://secureledgerssolutions.com/crypto-liquidity-explained)
 - [How Businesses Can Integrate Crypto Payments Into Their Website](https://secureledgerssolutions.com/crypto-payment-integration-website-payment-gateway)
 
 ## Company
+- [Start a confidential case review](https://secureledgerssolutions.com/case-review)
+- [About us](https://secureledgerssolutions.com/about-us)
 - [FAQs](https://secureledgerssolutions.com/faqs)
-- [Contact / book a consultation](https://secureledgerssolutions.com/contact-us)
+- [Contact](https://secureledgerssolutions.com/contact-us)
 - [Privacy Policy](https://secureledgerssolutions.com/privacy-policy)
 - [Terms of Service](https://secureledgerssolutions.com/terms-conditions)

@@ -2,8 +2,7 @@ import React from "react";
 import { useParams } from "react-router-dom";
 
 import Dashboard from "./Blogsdisplay";
-import Footer from "../Home/Footer";
-import Header from "../Home/header";
+import PageShell from "../components/PageShell";
 import NotFound from "../components/NotFound";
 import { blogs } from "../Blog/data/blogboxes";
 
@@ -15,11 +14,9 @@ function Index() {
   if (!blogs.some((b) => b.slug === slug)) return <NotFound />;
 
   return (
-    <>
-        <Header/>
-        <Dashboard/>
-        <Footer/>
-    </>
+    <PageShell>
+      <Dashboard />
+    </PageShell>
   )
 }
 

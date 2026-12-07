@@ -53,6 +53,29 @@ export function trackLead(formId, formEl) {
   }
 }
 
+// Lead event for forms that send a params object instead of a <form>
+// element (the multi-step case review). Only categories and bands are sent.
+export function trackLeadDetails({ formId, service, subservice, amountBand, contactMethod }) {
+  if (!isBrowser) return;
+  pushEvent("generate_lead", {
+    form_id: formId,
+    lead_service: service,
+    lead_subservice: subservice,
+    lead_amount_band: amountBand,
+    lead_contact_method: contactMethod,
+    page_path: window.location.pathname,
+  });
+  if (typeof window.fbq === "function") {
+    window.fbq("track", "Lead", { content_category: service || formId });
+  }
+}
+
+// Fired when a visitor moves to the next step of a multi-step form, to find
+// where people drop off.
+export function trackFormStep(formId, step, issue) {
+  pushEvent("form_step", { form_id: formId, form_step: step, lead_subservice: issue, page_path: isBrowser ? window.location.pathname : undefined });
+}
+
 function sizeBand(value) {
   if (!value) return undefined;
   if (value < 100000) return "under_100k";
@@ -83,8 +106,10 @@ export function initClickTracking() {
         pushEvent("contact_click", { ...base, contact_method: "phone" });
       } else if (/wa\.me|whatsapp\.com/i.test(href)) {
         pushEvent("contact_click", { ...base, contact_method: "whatsapp" });
+      } else if (/\/case-review\b/.test(href)) {
+        pushEvent("cta_click", { ...base, cta_type: "case_review" });
       } else if (/\/contact-us\b/.test(href)) {
-        pushEvent("cta_click", { ...base, cta_type: "consultation" });
+        pushEvent("cta_click", { ...base, cta_type: "contact" });
       } else if (/^https?:\/\//i.test(href) && !href.includes(window.location.hostname)) {
         pushEvent("outbound_click", base);
       }
