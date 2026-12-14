@@ -59,15 +59,18 @@
     <!-- Google tag (gtag.js)
          - GA4 G-MD64Y280T9: property "secureledgerssolutions.com" in the
            "Secure Ledger Solutions" Analytics account (ghazanfar@agcgl.com).
-           send_page_view is off because the React app sends one page_view per
-           route itself (src/lib/analytics.js), with the right page title.
+           The Google tag sends the page_view for the first page load; the
+           React app sends one page_view for every later route change
+           (src/lib/analytics.js). "Page changes based on browser history
+           events" is turned off in the GA4 web stream so nothing is counted
+           twice.
          - Google Ads AW-17983648844. -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MD64Y280T9"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-MD64Y280T9', { send_page_view: false });
+      gtag('config', 'G-MD64Y280T9');
       gtag('config', 'AW-17983648844');
     </script>
 

@@ -20,10 +20,16 @@ const GA4_EVENTS = {
   outbound_click: "outbound_click",
 };
 
+// The Google tag already sends a page_view for the first page load, so only
+// later route changes are sent to GA4 from here.
+let pageViewsSeen = 0;
+
 export function pushEvent(event, params = {}) {
   if (!isBrowser) return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event, ...params });
+
+  if (event === "virtual_page_view" && ++pageViewsSeen === 1) return;
 
   const gaEvent = GA4_EVENTS[event];
   if (gaEvent && typeof window.gtag === "function") {

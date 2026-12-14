@@ -22,9 +22,9 @@ Step-by-step setup for Google Tag Manager, Google Analytics 4, Search Console, B
 
 GA4 is loaded with gtag.js, not through GTM, so it works without publishing anything in GTM:
 
-1. `public/index.html` configures `G-MD64Y280T9` with `send_page_view: false`.
-2. `src/lib/analytics.js` sends one `page_view` per route (from `virtual_page_view`) plus `generate_lead`, `form_step`, `cta_click`, `contact_click` and `outbound_click`.
-3. In GA4 Admin: mark `generate_lead` as a **key event**, and in the web stream's Enhanced measurement settings turn **off** "Page changes based on browser history events" so route changes are not counted twice.
+1. `public/index.html` configures `G-MD64Y280T9`; the Google tag sends the `page_view` for the first page load.
+2. `src/lib/analytics.js` sends a `page_view` for every later route change (from `virtual_page_view`) plus `generate_lead`, `form_step`, `cta_click`, `contact_click` and `outbound_click`.
+3. In GA4 Admin: mark `generate_lead` as a **key event**, and in the web stream's Enhanced measurement settings turn **off** "Page changes based on browser history events" and "Outbound clicks" so route changes and outbound clicks are not counted twice (both done on 14 December 2026).
 
 Do not import `gtm-container-import.json` into GTM or add any GA4 tag there while this setup is in place: every event would be counted twice.
 
