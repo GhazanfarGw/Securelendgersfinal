@@ -34,7 +34,7 @@ const Footer = () => {
                             Address
                         </h1>
                         <p className='text-sm text-[#C3CDD3] md:pt-4 pt-2'>
-                            33 Queen St, London EC4R 1AP. <br /> 15813 Waterloo Rd, Cleveland, OH 44110, USA.
+                            Office 6, 33 Queen St, London EC4R 1AP. <br /> 15813 Waterloo Rd, Cleveland, OH 44110, USA.
                         </p>
                     </div>
                     <div className='md:pt-0 pt-10'>

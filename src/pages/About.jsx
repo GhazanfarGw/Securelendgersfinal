@@ -117,7 +117,7 @@ export default function About() {
             <ul className="mt-6 space-y-5">
               <li className="flex gap-3">
                 <MapPin size={20} className="mt-0.5 shrink-0 text-brand-300" aria-hidden="true" />
-                <span><span className="block font-semibold">London</span><span className="text-ink-300">33 Queen St, London EC4R 1AP, United Kingdom</span></span>
+                <span><span className="block font-semibold">London</span><span className="text-ink-300">Office 6, 33 Queen St, London EC4R 1AP, United Kingdom</span></span>
               </li>
               <li className="flex gap-3">
                 <MapPin size={20} className="mt-0.5 shrink-0 text-brand-300" aria-hidden="true" />

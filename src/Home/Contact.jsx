@@ -131,7 +131,7 @@ export default function ContactServicePage() {
             </div>
             <ul className="mt-8 space-y-4 text-ink-700">
               <li className="flex gap-3"><Mail size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-brand-700 break-all">{CONTACT_EMAIL}</a></li>
-              <li className="flex gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><span>33 Queen St, London EC4R 1AP, UK<br />15813 Waterloo Rd, Cleveland, OH 44110, USA</span></li>
+              <li className="flex gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><span>Office 6, 33 Queen St, London EC4R 1AP, UK<br />15813 Waterloo Rd, Cleveland, OH 44110, USA</span></li>
               <li className="flex gap-3"><ShieldCheck size={20} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" /><span>We will never ask for your seed phrase, private keys or passwords.</span></li>
             </ul>
           </div>

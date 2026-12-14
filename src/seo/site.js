@@ -8,6 +8,8 @@ export const SITE_NAME = "Secure Ledger Solutions";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 export const LOGO_URL = `${SITE_URL}/favicon_black.png`;
 export const CONTACT_EMAIL = "support@secureledgerssolutions.com";
+// Same number as the Google Business Profile (keep the two identical).
+export const CONTACT_PHONE = "+1-216-387-6866";
 
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/profile.php?id=61588264681373",
@@ -18,7 +20,7 @@ export const SOCIAL_PROFILES = [
 export const ADDRESSES = [
   {
     "@type": "PostalAddress",
-    streetAddress: "33 Queen St",
+    streetAddress: "Office 6, 33 Queen St",
     addressLocality: "London",
     postalCode: "EC4R 1AP",
     addressCountry: "GB",
@@ -44,6 +46,7 @@ export const organizationSchema = {
   logo: LOGO_URL,
   image: DEFAULT_OG_IMAGE,
   email: CONTACT_EMAIL,
+  telephone: CONTACT_PHONE,
   description:
     "Crypto recovery assistance and crypto consulting from a team with 10 years in crypto: help with stuck withdrawals, frozen exchange accounts, scams and hacks, lost wallet access and misdirected transfers, plus investment strategy, safe buying and selling and portfolio reviews.",
   address: ADDRESSES,
@@ -67,6 +70,7 @@ export const organizationSchema = {
       "@type": "ContactPoint",
       contactType: "customer support",
       email: CONTACT_EMAIL,
+      telephone: CONTACT_PHONE,
       url: `${SITE_URL}/contact-us`,
       availableLanguage: ["English"],
     },
