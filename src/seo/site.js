@@ -13,7 +13,6 @@ export const CONTACT_PHONE = "+1-216-387-6866";
 
 export const SOCIAL_PROFILES = [
   "https://www.facebook.com/profile.php?id=61588264681373",
-  "https://www.linkedin.com/company/secureledgerssolutions/",
   "https://www.instagram.com/secure_ledger_solutions/",
 ];
 
