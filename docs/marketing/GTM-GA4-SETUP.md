@@ -6,37 +6,27 @@ Step-by-step setup for Google Tag Manager, Google Analytics 4, Search Console, B
 
 | Tool | ID | Where |
 |---|---|---|
-| Google Tag Manager | `GTM-KXHNSKRJ` | `public/index.html` |
-| GA4 measurement ID | `G-WY9P52RGQG` | configure **inside GTM only** |
+| Google Analytics 4 | `G-MD64Y280T9` | `public/index.html` (gtag.js); events sent from `src/lib/analytics.js` |
+| Google Tag Manager | `GTM-KXHNSKRJ` | `public/index.html` (kept for future tags; **no GA4 tag in it**) |
 | Google Ads | `AW-17983648844` | `public/index.html` (gtag config) |
 | Meta Pixel | `759293260583820` | `public/index.html` |
 | Search Console verification | meta tag + `public/googleb3569abc01a6cdec.html` | keep both |
 
-**Which Google account owns what (December 2026)**
+**Which Google account owns what (14 December 2026)**
 
-GTM-KXHNSKRJ and GA4 G-WY9P52RGQG both belong to the business's own Google account, the one that also owns Search Console. Set up every tag, conversion and report under that account.
+- **ghazanfar@agcgl.com** (main account): Search Console domain property `secureledgerssolutions.com` (Owner), and the GA4 account "Secure Ledger Solutions" (420466920) with property `secureledgerssolutions.com` (569684566), web stream `G-MD64Y280T9`. GA4 and Search Console are linked.
+- **ghazanfarblinktader@gmail.com**: also an Owner of the Search Console property, and owner of GTM-KXHNSKRJ and the old, unused GA4 property G-WY9P52RGQG.
+- **Google Ads AW-17983648844** belongs to whoever set up the Ads account. Its combined Google tag `GT-WR9FSKPK` also sends page views to **G-RHQZB6QR3D**, an Analytics property none of the accounts above can open. To stop that and bring Ads under the main account: in Google Ads, add ghazanfar@agcgl.com as Admin, remove G-RHQZB6QR3D as a destination of `GT-WR9FSKPK` (Tools, Data manager, Google tag), then link Ads to G-MD64Y280T9 (GA4 Admin, Product links, Google Ads links).
 
-What the site sent before this change, checked against the live Google scripts on 12 December 2026:
+### How GA4 is set up
 
-- **GTM-NKQQRS9K** (the container the site loaded until December 2026) is published but **empty**: no tags, so it never sent anything. It was added with the very first upload of the site in May 2026, so it most likely belongs to the developer account that built it.
-- **GA4 G-RHQZB6QR3D** receives the site's page views through the **Google Ads tag**, not through Tag Manager. In Google's tag settings, Google Ads `AW-17983648844` and `G-RHQZB6QR3D` are combined into one Google tag, `GT-WR9FSKPK`, and the two are linked. Because `public/index.html` loads the Ads tag, every page view goes to G-RHQZB6QR3D. Its owner is whoever set up that Google Ads account.
-- **G-WY9P52RGQG** received nothing: the page loaded the gtag.js library with that ID but never configured it.
+GA4 is loaded with gtag.js, not through GTM, so it works without publishing anything in GTM:
 
-### Switching containers
+1. `public/index.html` configures `G-MD64Y280T9` with `send_page_view: false`.
+2. `src/lib/analytics.js` sends one `page_view` per route (from `virtual_page_view`) plus `generate_lead`, `form_step`, `cta_click`, `contact_click` and `outbound_click`.
+3. In GA4 Admin: mark `generate_lead` as a **key event**, and in the web stream's Enhanced measurement settings turn **off** "Page changes based on browser history events" so route changes are not counted twice.
 
-Swapping GTM-NKQQRS9K for GTM-KXHNSKRJ loses no data, because both containers are empty. Page views keep flowing to G-RHQZB6QR3D through the Ads tag either way.
-
-1. In GTM-KXHNSKRJ, import `docs/marketing/gtm-container-import.json` (section 2.0).
-2. Test it in **Preview** (section 2.5), then **Publish**.
-3. Within an hour, GA4 **Realtime** for G-WY9P52RGQG shows visitors.
-
-### Bringing Google Ads under the same account
-
-To have everything under the business's account, the Google Ads account `AW-17983648844` must be too:
-
-1. Whoever administers that Ads account adds the business's Google account as an **Admin** (Google Ads, then Admin, then Access and security).
-2. To stop sending page views to G-RHQZB6QR3D, open Google Ads, then Tools, then Data manager, then **Google tag**, and remove `G-RHQZB6QR3D` as a destination of the combined tag `GT-WR9FSKPK`. Its past visit history stays in G-RHQZB6QR3D: ask its owner for access to keep reading it.
-3. Link Google Ads to G-WY9P52RGQG (GA4 Admin, then Product links, then Google Ads links) and create the lead conversion from section 6.2.
+Do not import `gtm-container-import.json` into GTM or add any GA4 tag there while this setup is in place: every event would be counted twice.
 
 ---
 

@@ -10,7 +10,7 @@ const BlogCard = ({ blog }) => (
       <img
         src={blog.image}
         className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
-        alt=""
+        alt={blog.imageAlt || ""}
         loading="lazy"
         width="1200"
         height="630"

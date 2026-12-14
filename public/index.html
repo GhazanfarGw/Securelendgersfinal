@@ -37,11 +37,12 @@
     <link rel="dns-prefetch" href="https://connect.facebook.net" />
     <link rel="dns-prefetch" href="https://api.coingecko.com" />
 
-    <!-- Google Tag Manager (GTM-KXHNSKRJ, owned by the same Google account as
-         GA4 G-WY9P52RGQG): GA4, Google Ads conversions and any
-         future tags are managed inside GTM. The site pushes these events to
-         dataLayer: virtual_page_view, generate_lead, cta_click, contact_click,
-         outbound_click, form_step, video_start, video_complete
+    <!-- Google Tag Manager (GTM-KXHNSKRJ): kept for future tags. GA4 is NOT
+         configured in GTM; it is configured below with gtag.js, so do not add
+         a GA4 tag in GTM or every page view will be counted twice.
+         The site pushes these events to dataLayer and to GA4:
+         virtual_page_view (sent to GA4 as page_view), generate_lead,
+         cta_click, contact_click, outbound_click, form_step
          (see src/lib/analytics.js). -->
     <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -55,14 +56,18 @@
     </script>
     <!-- End Google Tag Manager -->
 
-    <!-- Google tag (gtag.js): configures Google Ads AW-17983648844 only.
-         GA4 (G-WY9P52RGQG) must be configured once, inside GTM; do not add a
-         gtag('config', 'G-...') line here or page views will be counted twice. -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17983648844"></script>
+    <!-- Google tag (gtag.js)
+         - GA4 G-MD64Y280T9: property "secureledgerssolutions.com" in the
+           "Secure Ledger Solutions" Analytics account (ghazanfar@agcgl.com).
+           send_page_view is off because the React app sends one page_view per
+           route itself (src/lib/analytics.js), with the right page title.
+         - Google Ads AW-17983648844. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MD64Y280T9"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('config', 'G-MD64Y280T9', { send_page_view: false });
       gtag('config', 'AW-17983648844');
     </script>
 
