@@ -36,8 +36,13 @@ export function pushEvent(event, params = {}) {
 }
 
 // Fired on every client-side route change (the initial load included).
+// The <SEO> effect can run more than once for the same page while it loads
+// (lazy chunks, title updates), so a repeat of the last path is skipped.
+let lastTrackedPath = null;
 export function trackPageView(path) {
   if (!isBrowser) return;
+  if (path === lastTrackedPath) return;
+  lastTrackedPath = path;
   pushEvent("virtual_page_view", {
     page_path: path,
     page_location: window.location.href,
