@@ -26,6 +26,7 @@ export default function Index() {
     "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61588264681373",
+      "https://www.linkedin.com/company/secureledgerssolutions/",
       "https://www.instagram.com/secure_ledger_solutions/"
     ]
   },

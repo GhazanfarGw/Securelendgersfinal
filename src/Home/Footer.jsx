@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { ShieldCheck, Mail, MapPin, Phone, ArrowRight } from "lucide-react";
-import { FaFacebookF, FaInstagram } from "react-icons/fa";
+import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { RECOVERY_SERVICES, CONSULTING_SERVICES } from "../content/services";
 import { CONTACT_EMAIL, CONTACT_PHONE } from "../seo/site";
 
@@ -20,11 +20,10 @@ const SPECIALIST = [
   { title: "Asset protection", path: "/asset-protection" },
 ];
 
-// LinkedIn removed on 14 Dec 2026: the old company page no longer exists.
-// Add it back here and in src/seo/site.js once a new page is live.
 const SOCIAL = [
   { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61588264681373", Icon: FaFacebookF },
   { label: "Instagram", href: "https://www.instagram.com/secure_ledger_solutions/", Icon: FaInstagram },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/secureledgerssolutions/", Icon: FaLinkedinIn },
 ];
 
 function Column({ title, links }) {
