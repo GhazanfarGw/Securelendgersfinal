@@ -39,3 +39,5 @@ Tracking is set up through Google Tag Manager. See `docs/marketing/GTM-GA4-SETUP
 The site's main address is **https://www.secureledgerssolutions.com**: Vercel redirects the non-www address to it. Write every absolute URL (canonical tags, structured data, sitemap, robots.txt, `llms.txt`) with `www.`, so none of them points at a redirect. The base URL lives in `src/seo/site.js` (`SITE_URL`).
 
 Keep `public/sitemap.xml` in step with the routes in `src/App.js`: add a `<loc>` for every new public page.
+
+After each build, `scripts/prerender-heads.js` (the `postbuild` script) writes `build/<page>/index.html` for every page in `scripts/seo-pages.json`, so the first HTML Google receives already has that page's own title, description, canonical and structured data. After changing a page's SEO tags or adding a page to the sitemap, run `npm run build` and then `npm run seo:snapshot` (needs Python and Playwright), and commit the updated `scripts/seo-pages.json`.

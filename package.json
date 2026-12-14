@@ -34,9 +34,10 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "postbuild": "node scripts/prerender-heads.js",
+    "seo:snapshot": "python3 scripts/seo-snapshot.py"
   },
-  
   "eslintConfig": {
     "extends": [
       "react-app",
