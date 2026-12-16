@@ -19,13 +19,13 @@ export default function Index() {
     "@type": "Service",
     "name": "Security Governance",
     "description": "Our security governance framework ensures robust protection for digital assets through comprehensive risk management, compliance oversight, and proactive threat mitigation strategies.",
-    "url": "https://secureledgerssolutions.com/security-governance",
+    "url": "https://www.secureledgerssolutions.com/security-governance",
     "serviceType": "Crypto Security Governance",
     "provider": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -40,8 +40,8 @@ export default function Index() {
       <SEO
         title="Digital Asset Security Governance | Secure Ledger Solutions"
         description="Digital asset security governance: approval hierarchies, access control, policy enforcement and continuous monitoring for institutions holding crypto."
-        url="https://secureledgerssolutions.com/security-governance"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/security-governance"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
 

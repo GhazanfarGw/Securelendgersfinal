@@ -17,12 +17,12 @@ export default function Index() {
   "@type": "Service",
   "name": "Security Risk Management",
   "description": "Institutional crypto security risk management with cold storage, transaction risk intelligence, compliance frameworks, access control & cybersecurity.",
-  "url": "https://secureledgerssolutions.com/security-risk",
+  "url": "https://www.secureledgerssolutions.com/security-risk",
   "provider": {
     "@type": "Organization",
     "name": "Secure Ledger Solutions",
-    "url": "https://secureledgerssolutions.com/",
-    "logo": "https://secureledgerssolutions.com/favicon_black.png",
+    "url": "https://www.secureledgerssolutions.com/",
+    "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61588264681373",
       "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -38,8 +38,8 @@ export default function Index() {
     <SEO
       title="Crypto Security Risk Management & Asset Protection - Secure Ledger Solutions"
       description="Institutional crypto security risk management with cold storage, transaction risk intelligence, compliance frameworks, access control & cybersecurity."
-      url="https://secureledgerssolutions.com/security-risk"
-      image="https://secureledgerssolutions.com/og-image.jpg"
+      url="https://www.secureledgerssolutions.com/security-risk"
+      image="https://www.secureledgerssolutions.com/og-image.jpg"
       schema={schema}
     />
     <Header/>

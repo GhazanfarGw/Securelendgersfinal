@@ -19,13 +19,13 @@ export default function Index() {
     "@type": "Service",
     "name": "Transaction Systems",
     "description": "Our transaction systems provide seamless integration for high-volume crypto transactions, offering institutional liquidity management, OTC block trading, smart order routing, and fiat-to-crypto settlement infrastructure.",
-    "url": "https://secureledgerssolutions.com/transaction-systems",
+    "url": "https://www.secureledgerssolutions.com/transaction-systems",
     "serviceType": "Crypto Transaction Systems",
     "provider": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -40,8 +40,8 @@ export default function Index() {
       <SEO
         title="Crypto Transaction & Settlement Systems | Secure Ledger Solutions"
         description="Crypto transaction and settlement systems for high-volume flows: OTC block trading, smart order routing, approval controls and fiat-to-crypto settlement."
-        url="https://secureledgerssolutions.com/transaction-systems"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/transaction-systems"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
 

@@ -6,11 +6,27 @@ Step-by-step setup for Google Tag Manager, Google Analytics 4, Search Console, B
 
 | Tool | ID | Where |
 |---|---|---|
-| Google Tag Manager | `GTM-NKQQRS9K` | `public/index.html` |
-| GA4 measurement ID | `G-WY9P52RGQG` | configure **inside GTM only** |
+| Google Analytics 4 | `G-MD64Y280T9` | `public/index.html` (gtag.js); events sent from `src/lib/analytics.js` |
+| Google Tag Manager | `GTM-KXHNSKRJ` | `public/index.html` (kept for future tags; **no GA4 tag in it**) |
 | Google Ads | `AW-17983648844` | `public/index.html` (gtag config) |
 | Meta Pixel | `759293260583820` | `public/index.html` |
 | Search Console verification | meta tag + `public/googleb3569abc01a6cdec.html` | keep both |
+
+**Which Google account owns what (14 December 2026)**
+
+- **ghazanfar@agcgl.com** (main account): Search Console domain property `secureledgerssolutions.com` (Owner), and the GA4 account "Secure Ledger Solutions" (420466920) with property `secureledgerssolutions.com` (569684566), web stream `G-MD64Y280T9`. GA4 and Search Console are linked.
+- **ghazanfarblinktader@gmail.com**: also an Owner of the Search Console property, and owner of GTM-KXHNSKRJ and the old, unused GA4 property G-WY9P52RGQG.
+- **Google Ads AW-17983648844** belongs to whoever set up the Ads account. Its combined Google tag `GT-WR9FSKPK` also sends page views to **G-RHQZB6QR3D**, an Analytics property none of the accounts above can open. To stop that and bring Ads under the main account: in Google Ads, add ghazanfar@agcgl.com as Admin, remove G-RHQZB6QR3D as a destination of `GT-WR9FSKPK` (Tools, Data manager, Google tag), then link Ads to G-MD64Y280T9 (GA4 Admin, Product links, Google Ads links).
+
+### How GA4 is set up
+
+GA4 is loaded with gtag.js, not through GTM, so it works without publishing anything in GTM:
+
+1. `public/index.html` configures `G-MD64Y280T9`; the Google tag sends the `page_view` for the first page load.
+2. `src/lib/analytics.js` sends a `page_view` for every later route change (from `virtual_page_view`) plus `generate_lead`, `form_step`, `cta_click`, `contact_click` and `outbound_click`.
+3. In GA4 Admin: mark `generate_lead` as a **key event**, and in the web stream's Enhanced measurement settings turn **off** "Page changes based on browser history events" and "Outbound clicks" so route changes and outbound clicks are not counted twice (both done on 14 December 2026).
+
+Do not import `gtm-container-import.json` into GTM or add any GA4 tag there while this setup is in place: every event would be counted twice.
 
 ---
 
@@ -18,8 +34,8 @@ Step-by-step setup for Google Tag Manager, Google Analytics 4, Search Console, B
 
 Deploy the `claude/pensive-hawking-bsnu9a` branch (or merge it into the deployed branch), then confirm:
 
-- `https://secureledgerssolutions.com/sitemap.xml` lists 34 URLs, including `/crypto-recovery`, `/crypto-consulting`, `/case-review` and the nine service pages.
-- `https://secureledgerssolutions.com/llms.txt` loads.
+- `https://www.secureledgerssolutions.com/sitemap.xml` lists 34 URLs, including `/crypto-recovery`, `/crypto-consulting`, `/case-review` and the nine service pages.
+- `https://www.secureledgerssolutions.com/llms.txt` loads.
 - Opening `/how-to-sell-large-amounts-of-bitcoin-otc` directly (not by clicking) loads the article. If it shows a blank page or a server 404, the host is not rewriting unknown paths to `index.html`. Fix the rewrite rule on the host before anything else.
 
 ---
@@ -48,9 +64,19 @@ The Meta Pixel `Lead` event is fired by the site code on every successful form. 
 
 ---
 
-## 2. Google Tag Manager (container GTM-NKQQRS9K)
+## 2. Google Tag Manager (container GTM-KXHNSKRJ)
 
 Open tagmanager.google.com, then the container.
+
+### 2.0 Fast path: import the ready-made container
+
+`docs/marketing/gtm-container-import.json` holds every variable, trigger and tag from sections 2.1 to 2.3 (except the Google Ads conversion tag, which needs a label from Google Ads first).
+
+1. First look at **Tags**. If a Google Tag or GA4 Configuration tag for `G-WY9P52RGQG` already exists, note its name: after the import you will keep only one of the two.
+2. Go to **Admin**, then **Import Container**, choose the file, pick the **Default Workspace**, then **Merge** and **Rename conflicting tags, triggers and variables**.
+3. Check the preview (it lists what will be added) and **Confirm**.
+4. If step 1 found an existing GA4 tag, delete either it or the imported `Google Tag - GA4`, so only one remains. Two tags count every page view twice.
+5. Continue with 2.4 (consent) and 2.5 (test and publish).
 
 ### 2.1 Variables (Variables, then User-Defined, then New, then Data Layer Variable)
 
@@ -142,7 +168,7 @@ Admin settings:
 ## 4. Google Search Console
 
 1. **Add a Domain property** (recommended): go to search.google.com/search-console, then Add property, then Domain, then `secureledgerssolutions.com`, and add the TXT record at your DNS provider. This covers http, https, www and every subdomain. Keep the existing URL-prefix verification (meta tag and HTML file) as well.
-2. **Sitemaps**: submit `https://secureledgerssolutions.com/sitemap.xml`. Remove any old sitemap entries that return errors.
+2. **Sitemaps**: submit `https://www.secureledgerssolutions.com/sitemap.xml`. Remove any old sitemap entries that return errors.
 3. **URL Inspection, then Request indexing** for:
    - `/`
    - `/how-to-sell-large-amounts-of-bitcoin-otc`
@@ -209,7 +235,7 @@ A disapproved ad is recoverable; a suspended account often is not. If in doubt, 
 2. **Primary category**: pick the closest true match, for example *Consultant* or *Financial consultant*. Add secondary categories only if they are true. Do not choose a category that implies you are a law firm, a bank or a licensed investment adviser unless you are.
 3. Enter the address, or choose service area: list the cities and regions you actually serve.
 4. **Phone**: add a direct business number. The website currently shows no phone number; adding one to the footer and contact page as well improves both trust and conversions.
-5. **Website**: `https://secureledgerssolutions.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
+5. **Website**: `https://www.secureledgerssolutions.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
 6. **Verify**: Google usually asks for a video showing the signage, the office and proof of management (keys, business documents). Prepare these first.
 
 ### 7.3 Ready-to-paste content

@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# Secure Ledgers Solutions
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Website for [secureledgerssolutions.com](https://www.secureledgerssolutions.com), built with React (Create React App), Tailwind CSS and React Router.
 
-## Available Scripts
+## Repository and deployment
 
-In the project directory, you can run:
+- Code: **[Greatgroupgwi/secureledgersolutions](https://github.com/Greatgroupgwi/secureledgersolutions)**. It moved here in December 2026 after the previous GitHub account (GhazanfarGw) was suspended.
+- Hosting: the existing Vercel project **`securelendgersfinal`**, re-linked to this repository under **Settings → Git**. Its domains and settings were kept.
+- Every push to `main` deploys to production; other branches and pull requests get preview deployments.
 
-### `npm start`
+## Local development
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Requires Node.js 18 or newer.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```sh
+npm install
+npm start        # http://localhost:3000
+npm run build    # production build in build/
+npm test         # tests in watch mode
+```
 
-### `npm test`
+## Project layout
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Path | What it holds |
+| --- | --- |
+| `src/pages` | Main hub pages (recovery, consulting, case review, services, about) |
+| `src/components`, `src/ui` | Shared layout and UI components |
+| `src/content`, `src/Blog`, `src/Blog Details` | Page content and blog |
+| `src/seo` | Page titles, descriptions and structured data |
+| `public` | Images, icons, `sitemap.xml`, `robots.txt` |
+| `docs/marketing` | Growth plan, GTM/GA4 setup runbook and a GTM container import file |
 
-### `npm run build`
+## Analytics
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Tracking is set up through Google Tag Manager. See `docs/marketing/GTM-GA4-SETUP.md` for the events and parameters, and import `docs/marketing/gtm-container-import.json` into the GTM container to create the tags and triggers.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## SEO
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The site's main address is **https://www.secureledgerssolutions.com**: Vercel redirects the non-www address to it. Write every absolute URL (canonical tags, structured data, sitemap, robots.txt, `llms.txt`) with `www.`, so none of them points at a redirect. The base URL lives in `src/seo/site.js` (`SITE_URL`).
 
-### `npm run eject`
+Keep `public/sitemap.xml` in step with the routes in `src/App.js`: add a `<loc>` for every new public page.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+After each build, `scripts/prerender-heads.js` (the `postbuild` script) writes `build/<page>/index.html` for every page in `scripts/seo-pages.json`, so the first HTML Google receives already has that page's own title, description, canonical and structured data. After changing a page's SEO tags or adding a page to the sitemap, run `npm run build` and then `npm run seo:snapshot` (needs Python and Playwright), and commit the updated `scripts/seo-pages.json`.

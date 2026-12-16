@@ -1,9 +1,9 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ShieldCheck, Mail, MapPin, ArrowRight } from "lucide-react";
+import { ShieldCheck, Mail, MapPin, Phone, ArrowRight } from "lucide-react";
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 import { RECOVERY_SERVICES, CONSULTING_SERVICES } from "../content/services";
-import { CONTACT_EMAIL } from "../seo/site";
+import { CONTACT_EMAIL, CONTACT_PHONE } from "../seo/site";
 
 const COMPANY = [
   { title: "About us", path: "/about-us" },
@@ -84,7 +84,7 @@ export default function Footer() {
             <li className="flex gap-2.5">
               <MapPin size={18} className="mt-0.5 shrink-0 text-brand-300" aria-hidden="true" />
               <span>
-                33 Queen St, London EC4R 1AP, United Kingdom
+                Office 6, 33 Queen St, London EC4R 1AP, United Kingdom
                 <br />
                 15813 Waterloo Rd, Cleveland, OH 44110, USA
               </span>
@@ -93,6 +93,12 @@ export default function Footer() {
               <Mail size={18} className="mt-0.5 shrink-0 text-brand-300" aria-hidden="true" />
               <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-white break-all">
                 {CONTACT_EMAIL}
+              </a>
+            </li>
+            <li className="flex gap-2.5">
+              <Phone size={18} className="mt-0.5 shrink-0 text-brand-300" aria-hidden="true" />
+              <a href={`tel:${CONTACT_PHONE}`} className="hover:text-white">
+                +1 (216) 387-6866
               </a>
             </li>
           </ul>

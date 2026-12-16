@@ -9,12 +9,12 @@ export default function TermsConditions() {
   "@type": "WebPage",
   "name": "Terms of Service - Secure Ledger Solutions",
   "description": "Secure Ledger Solutions Terms of Service: platform usage, client responsibilities, service limitations, compliance & digital asset transaction terms.",
-  "url": "https://secureledgerssolutions.com/terms-conditions",
+  "url": "https://www.secureledgerssolutions.com/terms-conditions",
   "publisher": {
     "@type": "Organization",
     "name": "Secure Ledger Solutions",
-    "url": "https://secureledgerssolutions.com/",
-    "logo": "https://secureledgerssolutions.com/favicon_black.png"
+    "url": "https://www.secureledgerssolutions.com/",
+    "logo": "https://www.secureledgerssolutions.com/favicon_black.png"
   }
   };
   return (
@@ -22,8 +22,8 @@ export default function TermsConditions() {
       <SEO
         title="Terms of Service - Secure Ledger Solutions"
         description="Secure Ledger Solutions Terms of Service: platform usage, client responsibilities, service limitations, compliance & digital asset transaction terms."
-        url="https://secureledgerssolutions.com/terms-conditions"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/terms-conditions"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <Header />

@@ -1,24 +1,54 @@
 // Central analytics helpers.
 //
-// Every event is pushed to window.dataLayer so Google Tag Manager
-// (container GTM-NKQQRS9K) stays the single place where GA4, Google Ads
-// and other tags are configured. See docs/marketing/GTM-GA4-SETUP.md for
-// the matching tags, triggers and variables.
+// Every event is pushed to window.dataLayer (for Google Tag Manager,
+// container GTM-KXHNSKRJ) and sent to GA4 G-MD64Y280T9 through gtag.js,
+// which public/index.html configures. GA4 must not also be set up inside
+// GTM, or events will be counted twice.
 //
 // No personal data (name, email, phone, wallet address, message text) is
 // ever sent: only the service category, page and link details.
 
 const isBrowser = typeof window !== "undefined";
 
+// Events forwarded to GA4. virtual_page_view becomes GA4's page_view.
+const GA4_EVENTS = {
+  virtual_page_view: "page_view",
+  generate_lead: "generate_lead",
+  form_step: "form_step",
+  cta_click: "cta_click",
+  contact_click: "contact_click",
+  outbound_click: "outbound_click",
+};
+
+// The Google tag already sends a page_view for the first page load, so only
+// later route changes are sent to GA4 from here.
+let pageViewsSeen = 0;
+
 export function pushEvent(event, params = {}) {
   if (!isBrowser) return;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event, ...params });
+
+  if (event === "virtual_page_view" && ++pageViewsSeen === 1) return;
+
+  const gaEvent = GA4_EVENTS[event];
+  if (gaEvent && typeof window.gtag === "function") {
+    const clean = {};
+    Object.keys(params).forEach((k) => {
+      if (params[k] !== undefined && params[k] !== "") clean[k] = params[k];
+    });
+    window.gtag("event", gaEvent, clean);
+  }
 }
 
 // Fired on every client-side route change (the initial load included).
+// The <SEO> effect can run more than once for the same page while it loads
+// (lazy chunks, title updates), so a repeat of the last path is skipped.
+let lastTrackedPath = null;
 export function trackPageView(path) {
   if (!isBrowser) return;
+  if (path === lastTrackedPath) return;
+  lastTrackedPath = path;
   pushEvent("virtual_page_view", {
     page_path: path,
     page_location: window.location.href,

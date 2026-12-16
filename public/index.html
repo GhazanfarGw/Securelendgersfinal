@@ -30,17 +30,19 @@
     <meta data-static-seo property="og:description" content="Help with stuck withdrawals, frozen accounts, scams, lost wallet access and collapsed-exchange claims, plus crypto investment consulting. We never ask for your seed phrase." />
     <meta data-static-seo property="og:image:width" content="1200" />
     <meta data-static-seo property="og:image:height" content="630" />
-    <meta data-static-seo property="og:image" content="https://secureledgerssolutions.com/og-image.jpg" />
+    <meta data-static-seo property="og:image" content="https://www.secureledgerssolutions.com/og-image.jpg" />
     <meta data-static-seo name="twitter:card" content="summary_large_image" />
 
     <link rel="preconnect" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="https://connect.facebook.net" />
     <link rel="dns-prefetch" href="https://api.coingecko.com" />
 
-    <!-- Google Tag Manager (GTM-NKQQRS9K): GA4, Google Ads conversions and any
-         future tags are managed inside GTM. The site pushes these events to
-         dataLayer: virtual_page_view, generate_lead, cta_click, contact_click,
-         outbound_click, form_step, video_start, video_complete
+    <!-- Google Tag Manager (GTM-KXHNSKRJ): kept for future tags. GA4 is NOT
+         configured in GTM; it is configured below with gtag.js, so do not add
+         a GA4 tag in GTM or every page view will be counted twice.
+         The site pushes these events to dataLayer and to GA4:
+         virtual_page_view (sent to GA4 as page_view), generate_lead,
+         cta_click, contact_click, outbound_click, form_step
          (see src/lib/analytics.js). -->
     <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -50,18 +52,25 @@
     j.async=true;
     j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
     f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-NKQQRS9K');
+    })(window,document,'script','dataLayer','GTM-KXHNSKRJ');
     </script>
     <!-- End Google Tag Manager -->
 
-    <!-- Google tag (gtag.js): configures Google Ads AW-17983648844 only.
-         GA4 (G-WY9P52RGQG) must be configured once, inside GTM; do not add a
-         gtag('config', 'G-...') line here or page views will be counted twice. -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WY9P52RGQG"></script>
+    <!-- Google tag (gtag.js)
+         - GA4 G-MD64Y280T9: property "secureledgerssolutions.com" in the
+           "Secure Ledger Solutions" Analytics account (ghazanfar@agcgl.com).
+           The Google tag sends the page_view for the first page load; the
+           React app sends one page_view for every later route change
+           (src/lib/analytics.js). "Page changes based on browser history
+           events" is turned off in the GA4 web stream so nothing is counted
+           twice.
+         - Google Ads AW-17983648844. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MD64Y280T9"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+      gtag('config', 'G-MD64Y280T9');
       gtag('config', 'AW-17983648844');
     </script>
 
@@ -83,7 +92,7 @@
   <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript>
-      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NKQQRS9K"
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KXHNSKRJ"
       height="0" width="0" style="display:none;visibility:hidden"></iframe>
     </noscript>
 

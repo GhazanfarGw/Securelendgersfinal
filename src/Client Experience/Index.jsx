@@ -20,13 +20,13 @@ export default function Index() {
     "@type": "Service",
     "name": "Client Experience",
     "description": "Institutional support for high-value crypto with private consultations, confidential execution, dedicated advisory & risk-controlled workflows.",
-    "url": "https://secureledgerssolutions.com/client-experience",
+    "url": "https://www.secureledgerssolutions.com/client-experience",
     "serviceType": "Client Experience Optimization",
     "provider": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -45,8 +45,8 @@ export default function Index() {
       <SEO
         title="Client Experience for High-Value Crypto Transactions - Secure Ledger Solutions"
         description="Institutional support for high-value crypto with private consultations, confidential execution, dedicated advisory & risk-controlled workflows."
-        url="https://secureledgerssolutions.com/client-experience"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/client-experience"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <Header/>

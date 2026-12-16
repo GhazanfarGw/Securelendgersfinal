@@ -11,12 +11,12 @@ export default function Index() {
     "@type": "CollectionPage",
     "name": "Careers - Secure Ledger Solutions",
     "description": "Join our team at Secure Ledger Solutions and help shape the future of crypto security.",
-    "url": "https://secureledgerssolutions.com/careers",
+    "url": "https://www.secureledgerssolutions.com/careers",
     "mainEntity": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -30,8 +30,8 @@ export default function Index() {
       <SEO
         title="Careers at Secure Ledger Solutions - Crypto & Blockchain Team"
         description="Career opportunities at Secure Ledger Solutions in crypto liquidity management, digital asset security, blockchain infrastructure & institutional advisory."
-        url="https://secureledgerssolutions.com/careers"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/careers"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <Nav/>

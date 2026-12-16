@@ -18,12 +18,12 @@ export default function Index() {
   "@type": "Service",
   "name": "Asset Protection",
   "description": "Institutional digital asset protection with blockchain tracing, forensic analysis, recovery feasibility & exchange coordination for high-value cases.",
-  "url": "https://secureledgerssolutions.com/asset-protection",
+  "url": "https://www.secureledgerssolutions.com/asset-protection",
   "provider": {
     "@type": "Organization",
     "name": "Secure Ledger Solutions",
-    "url": "https://secureledgerssolutions.com/",
-    "logo": "https://secureledgerssolutions.com/favicon_black.png",
+    "url": "https://www.secureledgerssolutions.com/",
+    "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
     "sameAs": [
       "https://www.facebook.com/profile.php?id=61588264681373",
       "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -39,8 +39,8 @@ export default function Index() {
       <SEO
         title="Digital Asset Protection & Blockchain Asset Tracing - Secure Ledger Solutions"
         description="Institutional digital asset protection with blockchain tracing, forensic analysis, recovery feasibility & exchange coordination for high-value cases."
-        url="https://secureledgerssolutions.com/asset-protection"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/asset-protection"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <Header/>

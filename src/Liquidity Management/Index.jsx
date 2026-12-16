@@ -21,13 +21,13 @@ export default function Index() {
     "@type": "Service",
     "name": "Liquidity Management",
     "description": "High-volume crypto transactions with institutional liquidity management, OTC block trading, smart order routing & fiat-to-crypto settlement infrastructure.",
-    "url": "https://secureledgerssolutions.com/liquidity-management",
+    "url": "https://www.secureledgerssolutions.com/liquidity-management",
     "serviceType": "Crypto Liquidity Management",
     "provider": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -42,8 +42,8 @@ export default function Index() {
       <SEO
         title="Crypto Liquidity Management & OTC Execution - Secure Ledger Solutions"
         description="High-volume crypto transactions with institutional liquidity management, OTC block trading, smart order routing & fiat-to-crypto settlement infrastructure."
-        url="https://secureledgerssolutions.com/liquidity-management"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/liquidity-management"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
 

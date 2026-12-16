@@ -46,7 +46,7 @@ export default function ContactServicePage() {
           "@type": "ContactPage",
           "name": "Contact Secure Ledger Solutions",
           "description": "Contact Secure Ledger Solutions about crypto recovery help or crypto consulting.",
-          "url": "https://secureledgerssolutions.com/contact-us",
+          "url": "https://www.secureledgerssolutions.com/contact-us",
           "mainEntity": organizationSchema
 }];
   const form = useRef();
@@ -109,8 +109,8 @@ export default function ContactServicePage() {
       <SEO
         title="Contact Us: Crypto Recovery & Consulting | Secure Ledger Solutions"
         description="Stuck withdrawal, frozen account, scam, lost wallet or an investing question? Contact Secure Ledger Solutions. We never ask for seed phrases or passwords."
-        url="https://secureledgerssolutions.com/contact-us"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/contact-us"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <section className="bg-ink-50 bg-grid-faint">
@@ -131,7 +131,7 @@ export default function ContactServicePage() {
             </div>
             <ul className="mt-8 space-y-4 text-ink-700">
               <li className="flex gap-3"><Mail size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-brand-700 break-all">{CONTACT_EMAIL}</a></li>
-              <li className="flex gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><span>33 Queen St, London EC4R 1AP, UK<br />15813 Waterloo Rd, Cleveland, OH 44110, USA</span></li>
+              <li className="flex gap-3"><MapPin size={20} className="mt-0.5 shrink-0 text-brand-600" aria-hidden="true" /><span>Office 6, 33 Queen St, London EC4R 1AP, UK<br />15813 Waterloo Rd, Cleveland, OH 44110, USA</span></li>
               <li className="flex gap-3"><ShieldCheck size={20} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" /><span>We will never ask for your seed phrase, private keys or passwords.</span></li>
             </ul>
           </div>

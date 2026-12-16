@@ -9,13 +9,13 @@ export default function Index() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Privacy Policy - Secure Ledger Solutions",
-    "url": "https://secureledgerssolutions.com/privacy-policy",
+    "url": "https://www.secureledgerssolutions.com/privacy-policy",
     "description": "Learn how Secure Ledger Solutions collects, uses, and protects your personal information.",
     "publisher": {
       "@type": "Organization",
       "name": "Secure Ledger Solutions",
-      "url": "https://secureledgerssolutions.com/",
-      "logo": "https://secureledgerssolutions.com/favicon_black.png",
+      "url": "https://www.secureledgerssolutions.com/",
+      "logo": "https://www.secureledgerssolutions.com/favicon_black.png",
       "sameAs": [
         "https://www.facebook.com/profile.php?id=61588264681373",
         "https://www.linkedin.com/company/secureledgerssolutions/",
@@ -29,8 +29,8 @@ export default function Index() {
       <SEO
         title="Privacy Policy - Secure Ledger Solutions"
         description="Learn how Secure Ledger Solutions collects, protects, stores & processes personal information across our institutional crypto advisory services."
-        url="https://secureledgerssolutions.com/privacy-policy"
-        image="https://secureledgerssolutions.com/og-image.jpg"
+        url="https://www.secureledgerssolutions.com/privacy-policy"
+        image="https://www.secureledgerssolutions.com/og-image.jpg"
         schema={schema}
       />
       <Header/>
