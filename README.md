@@ -4,8 +4,8 @@ Website for [secureledgerssolutions.com](https://www.secureledgerssolutions.com)
 
 ## Repository and deployment
 
-- Code: **[Greatgroupgwi/secureledgersolutions](https://github.com/Greatgroupgwi/secureledgersolutions)**. It moved here in December 2026 after the previous GitHub account (GhazanfarGw) was suspended.
-- Hosting: the existing Vercel project **`securelendgersfinal`**, re-linked to this repository under **Settings → Git**. Its domains and settings were kept.
+- Code: **[GhazanfarGw/Securelendgersfinal](https://github.com/GhazanfarGw/Securelendgersfinal)**. While this account was suspended in December 2026 the work continued in a temporary copy (`Greatgroupgwi/secureledgersolutions`); it was all merged back here.
+- Hosting: the Vercel project **`securelendgersfinal`**, connected to this repository under **Settings → Git**.
 - Every push to `main` deploys to production; other branches and pull requests get preview deployments.
 
 ## Local development
